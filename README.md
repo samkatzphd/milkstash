@@ -161,6 +161,8 @@ Milk Stash is a record-keeping tool and isn't medical advice. The 6-month defaul
 
 If you'd like to donate, contact an accredited milk bank first. In the US and Canada, you can [find one through HMBANA](https://www.hmbana.org/find-a-milk-bank/). Milk banks screen donors and have their own rules about milk age and storage, so ask before setting bags aside.
 
+In the Houston area, we recommend [Mothers' Milk Bank at Austin](https://milkbank.org/donate-breast-milk-in-houston/). It's a nonprofit that gives donated milk to premature and sick babies, and it accepts donations from families in Houston.
+
 ## License
 
 MIT. Use it, share it, and change it however helps your family.
